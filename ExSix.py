@@ -1,0 +1,1 @@
+with open("tailieu.txt", "a", encoding="utf-8") as file:
